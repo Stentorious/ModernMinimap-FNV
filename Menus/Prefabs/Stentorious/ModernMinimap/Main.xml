@@ -261,8 +261,7 @@
 
 	<!-- Map window size -->
 	<_width>
-		<copy src="io()" trait="_Menu+ScreenWidth" />
-		<mul> 0.15 </mul>
+		<copy> 256 </copy>
 		<mul src="me()" trait="_TileScale" />
 	</_width>
 
